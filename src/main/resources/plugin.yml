@@ -1,11 +1,17 @@
 name: FirstJoinItems
-version: 1.0.0
+version: 1.1.0
 main: com.firstjoinitems.FirstJoinItems
 api-version: '1.21'
+author: Nahim
+description: Protected First Join Starter Items
+
 commands:
   fi:
-    description: Open Starter Items GUI
+    description: First Join Items management
+    usage: /fi [set|clear|give|reset|reload|help|info]
     permission: firstjoinitems.admin
+
 permissions:
   firstjoinitems.admin:
+    description: Manage FirstJoinItems
     default: op

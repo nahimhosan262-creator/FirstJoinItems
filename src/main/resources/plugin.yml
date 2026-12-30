@@ -1,0 +1,11 @@
+name: FirstJoinItems
+version: 1.0.0
+main: com.firstjoinitems.FirstJoinItems
+api-version: '1.21'
+commands:
+  fi:
+    description: Open Starter Items GUI
+    permission: firstjoinitems.admin
+permissions:
+  firstjoinitems.admin:
+    default: op

@@ -137,6 +137,11 @@ public final class FirstJoinItems extends JavaPlugin
                 return;
             }
 
+            if (slot >= holder.inventory.getSize()) {
+                event.setCancelled(event.isShiftClick());
+                return;
+            }
+
             if (event.getClickedInventory() != holder.inventory) return;
 
             if (slot == 45) {
